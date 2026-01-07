@@ -9,7 +9,7 @@ body {
 /* DASHBOARD */
 .dashboard {
   display: flex;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 /* SIDEBAR */
@@ -17,7 +17,7 @@ body {
   width: 240px;
   background: linear-gradient(180deg, #0c0c2a, #050510);
   padding: 30px 20px;
-  border-right: 1px solid #1f1fff;
+  border-right: 1px solid #b400ff26;
 }
 
 .sidebar .logo {
@@ -358,5 +358,130 @@ body {
   .campaign-list {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+
+.campaign-budget {
+  margin-top: 15px;
+}
+
+.budget-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.budget-percent {
+  color: #00ff99;
+}
+
+.budget-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.budget-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00ffff, #00ff99);
+  box-shadow: 0 0 10px rgba(0,255,255,0.6);
+}
+
+.budget-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  margin-top: 6px;
+  color: #888;
+}
+
+/* RULES & MATERIAL */
+.campaign-rules,
+.campaign-material {
+  margin: 14px 0;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(255,255,255,0.15);
+}
+
+.section-label {
+  display: block;
+  font-size: 12px;
+  color: #00ffff;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.campaign-rules ul {
+  padding-left: 16px;
+  margin: 0;
+}
+
+.campaign-rules li {
+  font-size: 12px;
+  color: #bbb;
+  margin-bottom: 6px;
+  list-style: disc;
+}
+
+/* MATERIAL */
+.material-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.material-item {
+  padding: 6px 12px;
+  font-size: 11px;
+  border-radius: 20px;
+  border: 1px solid #00ffff;
+  color: #00ffff;
+  text-decoration: none;
+  background: rgba(0,255,255,0.08);
+  transition: 0.3s;
+}
+
+.material-item:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+.campaign-info {
+  display: flex;
+  gap: 16px;
+  margin: 18px 0;
+}
+
+.info-item {
+  flex: 1;
+  padding: 10px 12px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 10px;
+}
+
+.info-item strong,
+.info-item span:last-child {
+  display: block;
+  margin-top: 6px;
+  font-weight: 500;
+  color: #eaeaff;
+}
+
+.info-item small {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #888;
+} 
+
+.label {
+  font-size: 11px;
+  color: #00ffff;
+  letter-spacing: 1px;
 }
 
